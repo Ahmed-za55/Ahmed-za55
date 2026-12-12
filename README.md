@@ -13,7 +13,7 @@ Building deterministic security gates, execution sandboxes, and runtime provenan
 
 ---
 
-### 👤 About Me | عني
+### 👤 About Me | 
 - 🎓 **Bio-Artificial Intelligence** undergraduate at **Kafrelsheikh University** (Class of 2028)
 - 🛡️ Focused on **AI Agent Security**, **Runtime Provenance**, **Execution Sandboxing**, and **MCP (Model Context Protocol)** tooling
 - 🏆 **1st Place Winner** — *Mathematics for Systems Security* Hackathon (Devpost)
@@ -22,7 +22,7 @@ Building deterministic security gates, execution sandboxes, and runtime provenan
 
 ---
 
-### 🚀 Featured Projects | أبرز المشاريع
+### 🚀 Featured Projects | 
 
 | Project | Description | Tech Stack |
 | :--- | :--- | :--- |
@@ -34,7 +34,7 @@ Building deterministic security gates, execution sandboxes, and runtime provenan
 
 ---
 
-### 🧠 Tech Stack | المهارات التقنية
+### 🧠 Tech Stack 
 
 - **Languages:** Python, C++, SQL, JavaScript, HTML/CSS
 - **AI & Machine Learning:** PyTorch, Scikit-learn, Pandas, NumPy, OpenCV, YOLOv8, Ollama
@@ -44,7 +44,7 @@ Building deterministic security gates, execution sandboxes, and runtime provenan
 
 ---
 
-### 📊 GitHub Activity | إحصائيات النشاط
+### 📊 GitHub Activity 
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Ahmed-za55&show_icons=true&theme=tokyonight&hide_border=true" alt="Ahmed's GitHub Stats" height="165" />
@@ -53,7 +53,7 @@ Building deterministic security gates, execution sandboxes, and runtime provenan
 
 ---
 
-### 📫 Contact Me | تواصل معي
+### 📫 Contact Me 
 - 📧 **Email:** [za5599940@gmail.com](mailto:za5599940@gmail.com)
 - 💼 **LinkedIn:** [linkedin.com/in/ahmed-sharaf-439aba388](https://www.linkedin.com/in/ahmed-sharaf-439aba388)
 - 🐙 **GitHub:** [github.com/Ahmed-za55](https://github.com/Ahmed-za55)
