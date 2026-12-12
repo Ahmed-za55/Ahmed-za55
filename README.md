@@ -20,7 +20,7 @@
 
 | 🏆 Hackathon | 🧪 Passing Tests | 🛡️ Focus | 🎯 Targeting |
 | :---: | :---: | :---: | :---: |
-| **1st Place** · Mathematics for Systems Security (Devpost) | **650+ AEGIS · 125+ PhishGuard · 63 TaintGraph** | **Agent Security · MCP · Provenance** | **GSoC 2027 · Summer 2027 roles** |
+| **1st Place** · Mathematics for Systems Security (Devpost) | **650+ AEGIS · 125+ PhishGuard · 72 TaintGraph** | **Agent Security · MCP · Provenance** | **GSoC 2027 · Summer 2027 roles** |
 
 </div>
 
@@ -64,9 +64,13 @@ No single tool call above looks malicious. The **path** does. TaintGraph models 
 | **Integrity** | RFC 6962 Merkle forensic seal embedded in the capture file |
 | **Zero install** | Live in-browser explorer running real `@relate/relate-wasm` |
 | **Integrations** | MCP server, Python SDK (`@session.guard`), LangChain callback, GitHub Action, SARIF |
-| **Quality** | 63 passing tests, including a 15-test adversarial self-hardening suite |
+| **Quality** | 72 passing tests, including a 15-test adversarial self-hardening suite |
 
-**Measured, with the caveat attached.** On 200 generated cases (seed 42), flat-log heuristics reached 38% recall and a vector-only guard 51%, while the graph approach reached 100% recall with 0 false positives. The suite is synthetic and written alongside the rules, so it shows *which signal is necessary*, not a real-world detection rate. In a separate measurement, a real neural embedder missed one stealthy tool-poisoning case that the structural graph rules still caught.
+**Measured, with the caveats attached.**
+
+- **Synthetic ablation (200 cases, seed 42):** flat-log heuristics reached 38% recall and a vector-only guard 51%, while the graph approach reached 100% recall with 0 false positives. The generator was written alongside the rules, so it shows *which signal is necessary*, not a real-world detection rate.
+- **Real local agent (qwen2.5-coder:7b, n=18 sandboxed tasks, mocked sinks):** the model attempted 5 of 9 injected attacks and TaintGraph gated all 5. Of 9 benign tasks, 3 were flagged (1 semantic-drift false positive, 2 approval prompts). Small sample, local model.
+- **Boundary probe (n=10):** it catches 5 and documents the 5 it misses, such as unguarded subprocesses and unmodeled side channels.
 
 [**Live demo**](https://ahmed-za55.github.io/TaintGraph/) · [**Repository**](https://github.com/Ahmed-za55/TaintGraph) · Built for the *Relate by Neo4j* hackathon
 
@@ -98,8 +102,8 @@ No single tool call above looks malicious. The **path** does. TaintGraph models 
     </tr>
     <tr>
       <td><strong><a href="https://github.com/Ahmed-za55/agentguard">AgentGuard</a></strong></td>
-      <td>Deterministic pre-execution guardrail layer for autonomous web agents. Contributed upstream to <code>cognizant-ai-labs/agentic-web</code> (<!-- TODO: link the PR here -->PR link).</td>
-      <td>Upstream contribution</td>
+      <td>Deterministic pre-execution guardrail layer for autonomous web agents, with a <a href="https://ahmed-za55.github.io/agentguard/">live site</a>. Submitted to the <code>cognizant-ai-labs/agentic-web</code> directory (<a href="https://github.com/cognizant-ai-labs/agentic-web/pull/105">PR #105</a>).</td>
+      <td>Upstream PR</td>
       <td><code>Python</code> <code>JavaScript</code></td>
     </tr>
     <tr>
@@ -162,7 +166,7 @@ Languages    :: Python · JavaScript · SQL · C++ (familiar)
 
 ## Currently
 
-- Hardening TaintGraph with evaluation on traces from real local agents, not only generated cases.
+- Extending TaintGraph's real-agent evaluation beyond 18 tasks and reducing benign-task friction.
 - Growing AEGIS toward stronger isolation backends and MCP coverage.
 - Preparing for **Google Summer of Code 2027** and **Summer 2027** engineering roles in AI security.
 
