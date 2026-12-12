@@ -1,9 +1,12 @@
 <div align="center">
 
-# Ahmed Sharaf
-### AI Security & Agentic Systems Engineer · Bio-AI Undergraduate
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:161B22,100:1F6FEB&height=190&section=header&text=Ahmed%20Sharaf&fontColor=F0F6FC&fontSize=52&fontAlignY=38&desc=AI%20Agent%20Security%20%C2%B7%20Runtime%20Provenance%20%C2%B7%20Verifiable%20Guardrails&descAlignY=60&descSize=17" width="100%" alt="Ahmed Sharaf banner"/>
 
-Deterministic execution sandboxes, runtime provenance, and cryptographic guardrails for autonomous AI agents.
+<a href="https://github.com/Ahmed-za55">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Stopping+prompt+injection+before+tool+calls+execute;Graph+provenance+for+multi-agent+systems;Sandboxes%2C+audit+trails%2C+and+cryptographic+guardrails;Bio-AI+undergraduate+%C2%B7+Kafrelsheikh+University" alt="Typing animation"/>
+</a>
+
+<br/>
 
 [![Email](https://img.shields.io/badge/Email-za5599940%40gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=EA4335)](mailto:za5599940@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Sharaf-161B22?style=for-the-badge&logo=linkedin&logoColor=0A66C2)](https://www.linkedin.com/in/ahmed-sharaf-439aba388)
@@ -15,19 +18,57 @@ Deterministic execution sandboxes, runtime provenance, and cryptographic guardra
 
 <div align="center">
 
-| 🏆 Hackathon Win | 🧪 Verified Tests | 🛡️ Core Domain | 🎓 Education |
+| 🏆 Hackathon | 🧪 Passing Tests | 🛡️ Focus | 🎯 Targeting |
 | :---: | :---: | :---: | :---: |
-| **1st Place — Systems Security** | **650+ AEGIS · 125+ PhishGuard** | **Agent Security & MCP** | **Bio-AI @ Kafrelsheikh Univ.** |
+| **1st Place** · Mathematics for Systems Security (Devpost) | **650+ AEGIS · 125+ PhishGuard · 63 TaintGraph** | **Agent Security · MCP · Provenance** | **GSoC 2027 · Summer 2027 roles** |
 
 </div>
 
 ---
 
-## About
+## Who I am
 
-- Focusing on **AI agent containment**, **pre-execution policy enforcement**, and **runtime taint tracking** to defend autonomous workflows against prompt injection and unauthorized tool actions.
-- Building **Model Context Protocol (MCP)** integrations, cryptographic secret-sharing gateways, and verifiable audit trails.
-- Actively developing **[TaintGraph](https://github.com/Ahmed-za55/TaintGraph)** and **[AEGIS](https://github.com/Ahmed-za55/AEGIS)** while targeting **Google Summer of Code (GSoC) 2027** and **Summer 2027** engineering roles.
+I build the **security layer that autonomous AI agents are missing**: systems that decide *before* a tool call runs whether it should, and that leave behind evidence nobody can quietly edit.
+
+- **Contain**: sandboxes and policy engines that limit what an agent can touch.
+- **Trace**: graph-based provenance that exposes attacks no single log line reveals.
+- **Prove**: cryptographic audit trails, secret sharing, and tamper-evident records.
+
+I'm a Bio-AI undergraduate at Kafrelsheikh University, working mostly in Python, with a habit of measuring my own claims and publishing the limitations next to the results.
+
+---
+
+## Flagship: TaintGraph
+
+> **Wireshark for AI agents.** Catch multi-hop prompt injection and secret exfiltration in a single portable Relate (`.rl`) file.
+
+```mermaid
+flowchart LR
+    U["Untrusted GitHub issue"] -->|INFLUENCED_BY| A1["Triage agent"]
+    A1 -->|HANDED_OFF_TO| A2["Coder agent"]
+    A2 -->|READS| S[".env (secret)"]
+    A2 -->|WRITES| F["/tmp/staging.txt"]
+    F -->|READS| A3["Second agent"]
+    A3 -->|SENDS_TO| X["External sink"]
+    classDef bad fill:#3d1418,stroke:#f85149,color:#ffdcd7;
+    classDef ok fill:#0d2b45,stroke:#58a6ff,color:#cae8ff;
+    class U,X,S bad;
+    class A1,A2,A3,F ok;
+```
+
+No single tool call above looks malicious. The **path** does. TaintGraph models every goal, handoff, tool call, secret read, and sink as a property graph and runs multi-hop Cypher rules over it.
+
+| | |
+| :-- | :-- |
+| **Detection** | 8 built-in rules (MITRE ATLAS × OWASP LLM Top 10) plus YAML policy-as-code |
+| **Integrity** | RFC 6962 Merkle forensic seal embedded in the capture file |
+| **Zero install** | Live in-browser explorer running real `@relate/relate-wasm` |
+| **Integrations** | MCP server, Python SDK (`@session.guard`), LangChain callback, GitHub Action, SARIF |
+| **Quality** | 63 passing tests, including a 15-test adversarial self-hardening suite |
+
+**Measured, with the caveat attached.** On 200 generated cases (seed 42), flat-log heuristics reached 38% recall and a vector-only guard 51%, while the graph approach reached 100% recall with 0 false positives. The suite is synthetic and written alongside the rules, so it shows *which signal is necessary*, not a real-world detection rate. In a separate measurement, a real neural embedder missed one stealthy tool-poisoning case that the structural graph rules still caught.
+
+[**Live demo**](https://ahmed-za55.github.io/TaintGraph/) · [**Repository**](https://github.com/Ahmed-za55/TaintGraph) · Built for the *Relate by Neo4j* hackathon
 
 ---
 
@@ -36,47 +77,100 @@ Deterministic execution sandboxes, runtime provenance, and cryptographic guardra
 <table>
   <thead>
     <tr>
-      <th align="left">Repository</th>
-      <th align="left">Overview</th>
+      <th align="left">Project</th>
+      <th align="left">What it does</th>
+      <th align="left">Proof</th>
       <th align="left">Stack</th>
     </tr>
   </thead>
   <tbody>
     <tr>
-      <td><strong><a href="https://github.com/Ahmed-za55/TaintGraph">TaintGraph</a></strong></td>
-      <td>Pre-execution security gate and runtime provenance tracker isolating untrusted data flows across multi-step agent tool calls.</td>
-      <td><code>Python</code> <code>Graph Modeling</code> <code>Agent Security</code></td>
-    </tr>
-    <tr>
-      <td><strong><a href="https://github.com/Ahmed-za55/phish-guard-ai">PhishGuard AI</a></strong></td>
-      <td><strong>1st Place Winner (Mathematics for Systems Security, Devpost).</strong> Explainable ML phishing classifier with a fail-closed Gemini privacy gateway using AES-256-GCM vaulting and Shamir secret sharing (<code>125+</code> tests).</td>
-      <td><code>Python</code> <code>Scikit-learn</code> <code>Cryptography</code> <code>FastAPI</code></td>
-    </tr>
-    <tr>
       <td><strong><a href="https://github.com/Ahmed-za55/AEGIS">AEGIS</a></strong></td>
-      <td>Autonomous engineering agent runtime sandbox and policy enforcement engine with isolation backends, cryptographic audit logs, and MCP support (<code>650+</code> passing tests).</td>
+      <td>Runtime sandbox and policy-enforcement engine for autonomous engineering agents, with pluggable isolation backends, cryptographic audit logs, and MCP support.</td>
+      <td><code>650+</code> passing tests</td>
       <td><code>Python</code> <code>Docker</code> <code>MCP</code> <code>Pytest</code></td>
     </tr>
     <tr>
+      <td><strong><a href="https://github.com/Ahmed-za55/phish-guard-ai">PhishGuard AI</a></strong></td>
+      <td><strong>1st place, Mathematics for Systems Security (Devpost).</strong> Explainable phishing classifier behind a fail-closed Gemini privacy gateway using AES-256-GCM vaulting and Shamir secret sharing.</td>
+      <td><code>125+</code> passing tests</td>
+      <td><code>Python</code> <code>Scikit-learn</code> <code>Cryptography</code> <code>FastAPI</code></td>
+    </tr>
+    <tr>
       <td><strong><a href="https://github.com/Ahmed-za55/agentguard">AgentGuard</a></strong></td>
-      <td>Deterministic pre-execution guardrail layer for autonomous web agents; contributed upstream to <code>cognizant-ai-labs/agentic-web</code>.</td>
-      <td><code>Python</code> <code>JavaScript</code> <code>Agentic Web</code></td>
+      <td>Deterministic pre-execution guardrail layer for autonomous web agents. Contributed upstream to <code>cognizant-ai-labs/agentic-web</code> (<!-- TODO: link the PR here -->PR link).</td>
+      <td>Upstream contribution</td>
+      <td><code>Python</code> <code>JavaScript</code></td>
     </tr>
     <tr>
       <td><strong><a href="https://github.com/Ahmed-za55/AI-Blind-Assistant">AI Blind Assistant</a></strong></td>
-      <td>Real-time assistive computer vision pipeline combining object detection, image captioning, and OCR for audio feedback.</td>
-      <td><code>Python</code> <code>YOLOv8</code> <code>OpenCV</code> <code>PyTorch</code> <code>Tesseract</code></td>
+      <td>Real-time assistive vision pipeline: object detection, captioning, and OCR turned into audio feedback for visually impaired users.</td>
+      <td>Team project</td>
+      <td><code>YOLOv8</code> <code>OpenCV</code> <code>PyTorch</code> <code>Tesseract</code></td>
     </tr>
   </tbody>
 </table>
 
 ---
 
-## Stack
+## Engineering principles
+
+1. **Fail closed.** If a guard cannot decide, the action does not run.
+2. **Measure, then publish the limits.** Every benchmark in my repos ships with a "Limitations" section.
+3. **Evidence over logs.** If a record can be altered silently, it is not an audit trail.
+4. **Ship the demo.** A zero-install, runnable proof beats a description.
+
+---
+
+## Toolbox
+
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Neo4j](https://img.shields.io/badge/Neo4j%20%2F%20Relate-008CC1?style=flat-square&logo=neo4j&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux%20%2F%20WSL2-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+</div>
 
 ```text
-Languages    :: Python · C++ · SQL · JavaScript · HTML/CSS
-ML & Vision  :: PyTorch · Scikit-learn · YOLOv8 · OpenCV · Pandas · NumPy · Ollama
-Systems & AI :: FastAPI · Flask · MCP (Model Context Protocol) · Docker · REST APIs
-Security     :: Sandboxing · Runtime Provenance · AES-256-GCM · Shamir Secret Sharing · Pytest
-Environment  :: Linux (Ubuntu / WSL2) · Git & GitHub · VS Code
+Security     :: Sandboxing · Runtime Provenance · Taint Tracking · AES-256-GCM · Shamir Secret Sharing
+Agents       :: MCP (Model Context Protocol) · Tool-call guardrails · Multi-agent handoff analysis
+Graph        :: Cypher · Relate (embedded, WASM) · Property-graph modeling
+ML & Vision  :: PyTorch · Scikit-learn · YOLOv8 · OpenCV · Pandas · NumPy
+Backend      :: FastAPI · Flask · REST APIs · Pytest
+Languages    :: Python · JavaScript · SQL · C++ (familiar)
+```
+
+---
+
+## GitHub stats
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Ahmed-za55&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-za55&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117" alt="Top languages"/>
+
+</div>
+
+---
+
+## Currently
+
+- Hardening TaintGraph with evaluation on traces from real local agents, not only generated cases.
+- Growing AEGIS toward stronger isolation backends and MCP coverage.
+- Preparing for **Google Summer of Code 2027** and **Summer 2027** engineering roles in AI security.
+
+<div align="center">
+
+**Open to collaboration on agent security, MCP tooling, and verifiable AI systems.**
+[Email me](mailto:za5599940@gmail.com) · [LinkedIn](https://www.linkedin.com/in/ahmed-sharaf-439aba388)
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F6FEB,50:161B22,100:0D1117&height=110&section=footer" width="100%" alt="footer"/>
+
+</div>
