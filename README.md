@@ -100,10 +100,10 @@ No single tool call above looks malicious. The **path** does. TaintGraph models 
       <td><code>125+</code> passing tests</td>
       <td><code>Python</code> <code>Scikit-learn</code> <code>Cryptography</code> <code>FastAPI</code></td>
     </tr>
-    <tr>
+       <tr>
       <td><strong><a href="https://github.com/Ahmed-za55/agentguard">AgentGuard</a></strong></td>
-      <td>Deterministic pre-execution guardrail layer for autonomous web agents, with a <a href="https://ahmed-za55.github.io/agentguard/">live site</a>. Submitted to the <code>cognizant-ai-labs/agentic-web</code> directory (<a href="https://github.com/cognizant-ai-labs/agentic-web/pull/105">PR #105</a>).</td>
-      <td>Upstream PR</td>
+      <td>Deterministic pre-execution guardrail layer for autonomous web agents, with a <a href="https://ahmed-za55.github.io/agentguard/">live site</a>. Listed in the <code>cognizant-ai-labs/agentic-web</code> directory (<a href="https://github.com/cognizant-ai-labs/agentic-web/pull/105">PR #105, merged</a>).</td>
+      <td>Listed upstream</td>
       <td><code>Python</code> <code>JavaScript</code></td>
     </tr>
     <tr>
