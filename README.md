@@ -1,60 +1,59 @@
-<h1 align="center">Hi 👋, I'm Ahmed Sharaf</h1>
-<h3 align="center"Artificial intelligence>Student | AI Developer | Programmer</h3>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Orbitron&size=40&pause=1000&color=00FF00&center=true&vCenter=true&width=800&lines=Artificial+Intelligence+Enthusiast;Python+Developer;Machine+Learning+Learner;Always+Building+Projects+🚀" />
-</p>
+# Hi 👋, I'm Ahmed Sharaf
+### Bio-AI Student | AI Security & Agentic Systems Developer | Hackathon Winner 🏆
 
----
+Building deterministic security gates, execution sandboxes, and runtime provenance tools for autonomous AI agents.
 
-## 👤 About Me | عني
-- 🎓 **Artificial intelligence Student** at Kafrelsheikh University  
-- 🤖 Passionate about AI & Machine Learning  
-- 🐍 Skilled in Python, C++, and Web Development  
-- 💻 Currently working on: **Heart Disease Prediction Project** ---
+[![Email](https://img.shields.io/badge/Email-za5599940%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:za5599940@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ahmed%20Sharaf-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ahmed-sharaf-439aba388)
+[![GitHub](https://img.shields.io/badge/GitHub-Ahmed--za55-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Ahmed-za55)
 
-## 🧠 Skills | المهارات
-- **Languages:** Python 🐍, C++ 💻, HTML/CSS/JS 🌐
-- **AI/ML:** Scikit-learn, Pandas, Data Visualization 🤖
-- **Tools:** Git & GitHub 🧾, VS Code ⚡
+</div>
 
 ---
 
-## 📊 GitHub Stats | إحصائيات
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Ahmed-za55&show_icons=true&theme=radical" width="48%"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Ahmed-za55&theme=radical" width="48%"/>
-</p>
+### 👤 About Me | عني
+- 🎓 **Bio-Artificial Intelligence** undergraduate at **Kafrelsheikh University** (Class of 2028)
+- 🛡️ Focused on **AI Agent Security**, **Runtime Provenance**, **Execution Sandboxing**, and **MCP (Model Context Protocol)** tooling
+- 🏆 **1st Place Winner** — *Mathematics for Systems Security* Hackathon (Devpost)
+- 🔬 Currently developing **[TaintGraph](https://github.com/Ahmed-za55/TaintGraph)** (runtime taint-tracking for AI agents) and **[AEGIS](https://github.com/Ahmed-za55/AEGIS)** (policy-enforced agent runtime sandbox)
+- 🌱 Preparing for **Google Summer of Code (GSoC) 2027** open-source AI contributions
 
 ---
 
-## 📈 Activity Graph | مخطط النشاط
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Ahmed-za55&bg_color=000000&color=00FF00&line=00FF00&point=FFFFFF&area=true&hide_border=true"/>
-</p>
+### 🚀 Featured Projects | أبرز المشاريع
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **[PhishGuard AI](https://github.com/Ahmed-za55/phish-guard-ai)** 🏆 | **Hackathon Winner** — Explainable ML phishing domain classifier paired with a fail-closed Gemini privacy gateway using AES-256-GCM vaulting and Shamir $(2,3)$ secret sharing (125+ automated tests). | `Python` `Scikit-learn` `Cryptography` `FastAPI` |
+| **[AEGIS](https://github.com/Ahmed-za55/AEGIS)** | Autonomous engineering agent runtime sandbox and policy enforcement framework with cryptographic audit logging, MCP integration, and 650+ passing tests. | `Python` `Docker` `MCP` `Security Testing` |
+| **[TaintGraph](https://github.com/Ahmed-za55/TaintGraph)** | Pre-execution security gating and graph-based runtime taint tracking to prevent prompt injection and unauthorized data exfiltration in agent workflows. | `Python` `Graph Modeling` `AI Security` |
+| **[AgentGuard](https://github.com/Ahmed-za55/agentguard)** | Security guardrail layer for autonomous web agents; featured in `cognizant-ai-labs/agentic-web`. | `Python` `JavaScript` `Agentic Web` |
+| **[AI Blind Assistant](https://github.com/Ahmed-za55/AI-Blind-Assistant)** | Real-time assistive vision system combining object detection, image captioning, and OCR for visually impaired users. | `Python` `YOLOv8` `OpenCV` `PyTorch` `Tesseract` |
 
 ---
 
-## 📫 Contact Me | تواصل معي
-- 📧 Email: [za5599940@gmail.com](mailto:za5599940@gmail.com)  
-- 💼 GitHub: [github.com/Ahmed-za55](https://github.com/Ahmed-za55)
+### 🧠 Tech Stack | المهارات التقنية
+
+- **Languages:** Python, C++, SQL, JavaScript, HTML/CSS
+- **AI & Machine Learning:** PyTorch, Scikit-learn, Pandas, NumPy, OpenCV, YOLOv8, Ollama
+- **Agentic & Backend:** FastAPI, Flask, Model Context Protocol (MCP), Docker, REST APIs
+- **Security & Cryptography:** Execution Sandboxing, Taint Tracking, AES-256-GCM, Shamir Secret Sharing, Pytest
+- **Tools & Environments:** Git & GitHub, Linux (Ubuntu / WSL2), VS Code
 
 ---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Ahmed-za55&style=for-the-badge&color=00ff00" />
-</p>
-<!--
-**Ahmed-za55/Ahmed-za55** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 📊 GitHub Activity | إحصائيات النشاط
 
-Here are some ideas to get you started:
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Ahmed-za55&show_icons=true&theme=tokyonight&hide_border=true" alt="Ahmed's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmed-za55&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165" />
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 📫 Contact Me | تواصل معي
+- 📧 **Email:** [za5599940@gmail.com](mailto:za5599940@gmail.com)
+- 💼 **LinkedIn:** [linkedin.com/in/ahmed-sharaf-439aba388](https://www.linkedin.com/in/ahmed-sharaf-439aba388)
+- 🐙 **GitHub:** [github.com/Ahmed-za55](https://github.com/Ahmed-za55)
